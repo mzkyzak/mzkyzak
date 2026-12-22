@@ -13,7 +13,7 @@
 
 ---
 
-## 👨🏻‍💻 Programming Languages & Tools (AI)
+## 👨🏻‍💻 Coding Vibes full Programming Languages & Tools (AI)
 
 ### 🛠️ Languages & Tools
 
